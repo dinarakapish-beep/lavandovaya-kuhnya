@@ -3,17 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Лавандовая кухня — простые рецепты</title>
+    <title>Рецепты с любовью — простые рецепты</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="photos.css" />
+    <link rel="stylesheet" href="brand.css" />
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="Лавандовая кухня">
-        <span class="brand-mark">✦</span><span>Лавандовая<br /><b>кухня</b></span>
+      <a class="brand" href="#top" aria-label="Рецепты с любовью">
+        <span class="brand-mark">✦</span><span><b>Рецепты с любовью</b><small>простые рецепты для дома</small></span>
       </a>
       <nav aria-label="Основная навигация">
         <a href="#recipes">Рецепты</a>
@@ -75,7 +76,7 @@
     <dialog id="recipeDialog" class="recipe-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><div id="dialogContent"></div></dialog>
     <dialog id="productDialog" class="product-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><h3>Добавить продукт</h3><form id="productForm"><input id="newProduct" placeholder="Например, баклажан" required /><button class="button primary" type="submit">Добавить</button></form></dialog>
     <dialog id="shoppingDialog" class="product-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><h3>Добавить в покупки</h3><form id="shoppingForm"><input id="newShoppingProduct" placeholder="Например, хлеб" required /><button class="button primary" type="submit">Добавить</button></form></dialog>
-    <footer>Лавандовая кухня · рецепты, которым можно доверять</footer>
+    <footer>Рецепты с любовью · рецепты, которым можно доверять</footer>
     <script src="app.js"></script>
   </body>
 </html>
