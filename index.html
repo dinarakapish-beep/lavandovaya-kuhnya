@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лавандовая кухня — простые рецепты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="photos.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Лавандовая кухня">
+        <span class="brand-mark">✦</span><span>Лавандовая<br /><b>кухня</b></span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <a href="#recipes">Рецепты</a>
+        <a href="#fridge">Мой холодильник</a>
+        <a href="#shopping">Покупки</a>
+      </nav>
+      <button class="round-button" id="favoritesButton" aria-label="Избранное">♡ <span id="favoritesCount">0</span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">домашняя кухня без стресса</p>
+          <h1>Готовить вкусно<br />может каждый.</h1>
+          <p class="hero-text">Простые рецепты с понятными шагами, чтобы на кухне было спокойно, вкусно и по-домашнему уютно.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#recipes">Выбрать рецепт <span>→</span></a>
+            <a class="text-link" href="#fridge">Что есть дома? <span>↓</span></a>
+          </div>
+          <div class="quick-filters" aria-label="Быстрые фильтры">
+            <button data-filter="quick">до 30 минут</button>
+            <button data-filter="ovenless">без духовки</button>
+            <button data-filter="budget">бюджетно</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Свежие продукты на деревенском столе">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=85" alt="Свежие овощи и зелень на домашней кухне" />
+          <p>с любовью<br />из Прованса</p>
+        </div>
+      </section>
+
+      <section class="section recipes-section" id="recipes">
+        <div class="section-head">
+          <div><p class="eyebrow">выберите настроение</p><h2>Что приготовим?</h2></div>
+          <div class="filter-select"><label for="categoryFilter">Категория</label><select id="categoryFilter"><option value="all">Все рецепты</option><option value="breakfast">Завтраки</option><option value="lunch">Обеды</option><option value="dinner">Ужины</option><option value="dessert">Десерты</option></select></div>
+        </div>
+        <div class="recipe-grid" id="recipeGrid"></div>
+      </section>
+
+      <section class="fridge-layout section" id="fridge">
+        <div class="fridge-copy">
+          <p class="eyebrow">ваши запасы</p><h2>Мой холодильник</h2>
+          <p>Отметьте продукты, которые есть дома. Мы подскажем, что можно приготовить уже сегодня.</p>
+          <div class="match-card"><span class="match-icon">✦</span><div><b id="matchCount">3 рецепта</b><span>можно приготовить почти сразу</span></div></div>
+          <a href="#recipes" class="button primary">Подобрать рецепты <span>→</span></a>
+        </div>
+        <div class="fridge-card">
+          <div class="fridge-card-head"><span>Продукты дома</span><button id="addProductButton">+ Добавить</button></div>
+          <div class="product-list" id="productList"></div>
+        </div>
+      </section>
+
+      <section class="shopping-section section" id="shopping">
+        <div class="shopping-note"><span class="flower">✿</span><div><p class="eyebrow">ничего не забыть</p><h2>Список покупок</h2><p>Добавляйте недостающие ингредиенты из рецептов — всё соберётся здесь.</p></div></div>
+        <div class="shopping-content"><div class="shopping-list-head"><span>Нужно купить</span><button id="addShoppingButton">+ Добавить продукт</button></div><div id="shoppingList" class="shopping-list"></div><a class="yandex-link" href="https://eda.yandex.ru/" target="_blank" rel="noreferrer">Заказать продукты в Яндекс Еде <span>↗</span></a></div>
+      </section>
+    </main>
+
+    <dialog id="recipeDialog" class="recipe-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><div id="dialogContent"></div></dialog>
+    <dialog id="productDialog" class="product-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><h3>Добавить продукт</h3><form id="productForm"><input id="newProduct" placeholder="Например, баклажан" required /><button class="button primary" type="submit">Добавить</button></form></dialog>
+    <dialog id="shoppingDialog" class="product-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><h3>Добавить в покупки</h3><form id="shoppingForm"><input id="newShoppingProduct" placeholder="Например, хлеб" required /><button class="button primary" type="submit">Добавить</button></form></dialog>
+    <footer>Лавандовая кухня · рецепты, которым можно доверять</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
